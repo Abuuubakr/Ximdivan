@@ -1,0 +1,22 @@
+.Footer{
+    /* background: rgba(72, 184, 223, 0.2); */
+    /* background-size: cover; */
+    margin-top: 150px;
+    height: 210px;
+    display: flex;
+    align-items: center;
+}
+.Footer li{
+    list-style-type: none;
+    margin: 10px;
+}
+.Footer li a{
+    text-decoration: none;
+    color: #111;
+    margin: 10px;
+}
+@media(max-width : 900px){
+    .Footer{
+        margin-top: 360px;
+    }
+}

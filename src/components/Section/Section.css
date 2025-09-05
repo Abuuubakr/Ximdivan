@@ -1,0 +1,11 @@
+.Section{
+    display: flex;
+    justify-content: space-around;
+    /* height: 170px; */
+    width: 90%;
+    margin: auto;
+    background: rgba(72, 184, 223, 0.2);
+    background-size: cover;
+    margin: 0;
+    width: 100%;
+}
